@@ -27,13 +27,13 @@
 
 ### Metro do Porto - Rubi Line
 
-- **Description:** Works for the new Rubi metro line in Vila Nova de Gaia, Portugal.
-- **Phase:** Execution design (2025-2026).
-- **Structural type:** Precast prestressed concrete, in-situ concrete and bored pile retaining walls.
+- **Description:** Railway viaduct (Viaduct B) for the new Rubi metro line in Vila Nova de Gaia, Portugal.
+- **Phase:** Execution design (2026).
+- **Structural type:** Precast prestressed concrete and in-situ concrete.
 - **Scope of the design:**
-  - Viaduct B: variant design for a 126 m railway viaduct with five continuous spans of up to 30 m, using precast prestressed U-beams.
-  - Rotunda Edgar Cardoso Station: excavation, earth retaining and structures for the car park access ramps.
-  - Soares dos Reis Station: strutted bored pile wall for the access ramp.
+  - Variant design for a 126 m viaduct with five continuous spans of up to 30 m, using precast prestressed U-beams.
+- **My activities:**
+  - Structural design of the viaduct.
 
 ### APDL - Leixões Port Inspection Centre (CIPL)
 
@@ -74,6 +74,11 @@
   - Lightweight concrete flat slabs on a 7.5 x 7.5 m grid of columns and walls.
   - Elevated steel footbridge linking the new building to the existing hospital.
   - Underground technical galleries.
+- **My activities:**
+  - Concrete and slab design.
+  - Steel footbridge design.
+  - BIM modeling and drawings.
+  - Project coordination.
 
 ## Residential and Hotels
 
@@ -85,6 +90,11 @@
 - **Scope of the design:**
   - Concrete frames with seismic-resistant walls.
   - Precast slab solution for the floors.
+- **My activities:**
+  - Concrete and seismic design.
+  - Foundation design.
+  - BIM modeling and drawings.
+  - Project coordination.
 
 ### Hotel Gaia Tower
 
@@ -95,6 +105,11 @@
   - Lightweight concrete flat slabs, with walls and cores resisting wind and seismic actions.
   - Pile foundations combined with a concrete raft.
   - Excavation and strutted bored pile retaining walls.
+- **My activities:**
+  - Concrete and slab design.
+  - Foundation and earth retaining design.
+  - BIM modeling and drawings.
+  - Project coordination.
 
 ### Quinta das Conchinhas Housing Complex
 
@@ -105,6 +120,11 @@
   - Concrete frames with precast lightweight slabs in the towers.
   - Lightweight flat slabs and hollow-core slabs in the car parks.
   - Excavation and earth retaining design.
+- **My activities:**
+  - Concrete and slab design.
+  - Foundation and earth retaining design.
+  - BIM modeling and drawings.
+  - Project coordination.
 
 ### Kronos Homes - Zen Paço do Lumiar
 
@@ -147,6 +167,11 @@
   - Reconstruction of two volumes in reinforced concrete.
   - Structural strengthening of the existing third volume.
   - Excavation and earth retaining design.
+- **My activities:**
+  - Concrete and steel design.
+  - Strengthening of the existing building.
+  - BIM modeling and drawings.
+  - Project coordination.
 
 ### Águas de Gaia Headquarters
 
@@ -197,6 +222,10 @@
 - **Scope of the design:**
   - New industrial hall, 97 m long with a 19 m span.
   - Two new steel-framed office buildings with composite slabs.
+- **My activities:**
+  - Steel and connection design.
+  - Foundation design.
+  - BIM modeling and drawings.
 
 ### Entroncamento Logistics Platform
 
@@ -207,6 +236,10 @@
   - Gatehouse with a canopy over the access road.
   - Precast concrete warehouse of about 2300 m².
   - Workshop building.
+- **My activities:**
+  - Concrete and precast design.
+  - Foundation design.
+  - BIM modeling and drawings.
 
 ### FERPINTA - Industrial Facility in Abidjan
 
