@@ -262,7 +262,7 @@
 
 ### Finerge - Wind Turbine Foundation (Cypress-158)
 
-- **Description:** Optimization project of foundation for a wind turbine tower with 121 m height and rotor diameter of 158m in Portugal in response to the price rises caused by the war in Ukraine.
+- **Description:** Optimization project of foundation for a wind turbine tower with 121 m height and rotor diameter of 158m at the Toutiço wind farm, Coimbra, Portugal in response to the price rises caused by the war in Ukraine.
 - **Estimated Cost Saving:** 80k€ per foundation.
 - **Structural type:** Concrete.
 - **Project Environment:** CAD.
