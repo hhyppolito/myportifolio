@@ -316,7 +316,7 @@
 - Factory Gates and Facade Strengthening (CSWind) - Sever do Vouga/PT
 - Concrete Office Building with 14 floors - Gaia/PT
 - Cable Supported for PV panels - Montclair/FR
-- Metro Station in Paris - Paris/FR
+- Steel Roof Optimisation Study, Massy-Palaiseau Metro Station - Paris region/FR
 
 ### Licensing Design
 
