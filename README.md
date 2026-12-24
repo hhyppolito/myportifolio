@@ -19,7 +19,7 @@
 | [Healthcare](#healthcare) | Coimbra Maternity Hospital (CHUC) |
 | [Residential and Hotels](#residential-and-hotels) | Monte da Virgem Flats, Hotel Gaia Tower, Quinta das Conchinhas Housing Complex, Kronos Homes - Zen Paço do Lumiar, EFI - Cotovia |
 | [Offices](#offices) | Avenida de França Office Building, Águas de Gaia Headquarters |
-| [Industry and Logistics](#industry-and-logistics) | CSWind - Offshore Factory in Ílhavo, Ferromar - Industrial Facility in Ovar, Entroncamento Logistics Platform, FERPINTA - Bissau Abidjan |
+| [Industry and Logistics](#industry-and-logistics) | CSWind - Offshore Factory in Ílhavo, Ferromar - Industrial Facility in Ovar, Entroncamento Logistics Platform, FERPINTA - Industrial Facility in Abidjan |
 | [Energy and Water](#energy-and-water) | Finerge - Wind Turbine Foundation (Cypress-158), Oliveiras/EPAL - Asseiceira Mini-Hydro Plant |
 | [Other Projects](#other-projects) | Shorter list, by design phase |
 
@@ -151,7 +151,7 @@
 ### Águas de Gaia Headquarters
 
 - **Description:** Headquarters of the water supply agency of Vila Nova de Gaia municipality of Porto, Portugal.
-- **Estimated Cost:** 3.3€ Structures and Foundation.
+- **Estimated Cost:** 3.3M€ Structures and Foundation.
 - **Structural type:** Concrete and Precast Concrete.
 - **Project Environment:** CAD.
 - **My activities:** 
@@ -208,9 +208,9 @@
   - Precast concrete warehouse of about 2300 m².
   - Workshop building.
 
-### FERPINTA - Bissau Abidjan
+### FERPINTA - Industrial Facility in Abidjan
 
-- **Description:** Facility of the FERPINTA Group in Abidjan, Bissau.
+- **Description:** Facility of the FERPINTA Group in Abidjan, Ivory Coast.
 - **Estimated Cost:** 1.3M€ Structures and Foundation.
 - **Structural type:** Steel.
 - **Project Environment:** Tekla + CAD.
@@ -222,7 +222,7 @@
   - Draw 2D details.
 
 <div class="gallery">
-  <img src="assets/gifs/384.gif" alt="FERPINTA - Bissau Abidjan">
+  <img src="assets/gifs/384.gif" alt="FERPINTA - Industrial Facility in Abidjan">
 </div>
 
 ## Energy and Water
