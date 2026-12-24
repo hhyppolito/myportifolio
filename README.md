@@ -4,7 +4,7 @@
 - **Master in Civil Engineering Structures**
   - FEUP - University of Porto (_2020 - PORTUGAL_)
 - **Bachelor’s Degree in Civil Engineering** 
-  - UDESC - State University of Santa Catarina (_2016 - BRAZIL_)
+  - UDESC - State University of Santa Catarina (_2017 - BRAZIL_)
 
 ## Work Experience
 * **2020-PRESENT - VE-CONCEPT** - Structural Engineer and BIM Manager
@@ -194,7 +194,7 @@
 ### CSWind - Offshore Factory in Ílhavo
 
 - **Description:** Expansion of the CSWind Factory (Towers for offshore wind turbines) in Portugal.
-- **Estimated Cost:** 55M€ Structures and Foundation.
+- **Estimated Cost:** 52M€ project value.
 - **Structural type:** Precast and In-Situ Concrete and Steel.
 - **Project Environment:** Tekla + CAD.
 - **My activities:**
@@ -203,7 +203,7 @@
   - Project Coordination.
   - Design of a steel Frame warehouse with 52m free-span truss for a warehouse.
   - Design steel connections.
-  - Design of steel support structures for large gates with dimensions up to 11x15m.
+  - Design of steel support structures for large gates with dimensions up to 12x14m.
   - Draw 2D details and 3D modeling of structural elements.
 
 <div class="gallery">
